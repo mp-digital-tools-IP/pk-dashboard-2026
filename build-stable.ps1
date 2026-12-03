@@ -18,6 +18,7 @@ New-Item -ItemType Directory -Path $toolsRoot -Force | Out-Null
 $htmlFiles = @(
   "achievements.html",
   "admission-numbers.html",
+  "archive-2026.html",
   "book-viewer.html",
   "document-viewer.html",
   "exam-schedule.html",
